@@ -2,14 +2,7 @@
 
 # PORTSCAN // SIMPLES
 
-<pre>
-    +--------+
-    | TCP/IP |
-    | [====] |
-    +---+----+
-        |
-    ----+----
-</pre>
+<img src="assets/banner.svg" alt="PORTSCAN" width="880">
 
 **Educational TCP Port Scanner**
 
@@ -17,9 +10,13 @@
 ![Linux](https://img.shields.io/badge/Linux-101010?style=flat-square&logo=linux&logoColor=C40233)
 ![TCP](https://img.shields.io/badge/protocol-TCP-C40233?style=flat-square)
 
+[Português](#documentação-em-português) · [English](#english-guide)
+
 </div>
 
 ---
+
+## Documentação em português
 
 ## 01 // Sobre o projeto
 
@@ -74,6 +71,37 @@ Fecha o socket e continua
 ## 05 // Finalidade
 
 Projeto curricular para compreender a comunicação TCP e o comportamento de sockets. Execute somente em sistemas próprios ou com autorização expressa.
+
+---
+
+## English guide
+
+Portscan-Simples is a small educational TCP port scanner written in C. Its purpose is to demonstrate IPv4 sockets, TCP connections and fundamental network programming on Linux/POSIX systems.
+
+### Build and run
+
+Requirements: GCC, a compatible POSIX environment and standard networking headers.
+
+```bash
+git clone https://github.com/corujareal/Portscan-Simples.git
+cd Portscan-Simples
+gcc -Wall -Wextra portscan.c -o portscan
+./portscan 127.0.0.1
+```
+
+The example uses the local loopback interface. The program takes an IPv4 address, iterates sequentially through ports 1–1024, attempts a TCP connection using `connect()`, prints successful connections and closes each socket. The results depend on running services and network conditions.
+
+| C function | Purpose |
+| --- | --- |
+| socket() | Creates an IPv4 TCP socket |
+| inet_addr() | Converts the IPv4 address |
+| htons() | Converts the port to network byte order |
+| connect() | Attempts a TCP connection |
+| close() | Releases the socket descriptor |
+
+### Limitations
+
+The range is fixed, with no concurrency or explicit connection timeout. It does not resolve hostnames, support IPv6, identify service versions, or distinguish filtered ports from closed ones. It is not a production vulnerability scanner. Use only on your own systems or in explicitly authorized training environments.
 
 ---
 
