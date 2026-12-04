@@ -1,22 +1,26 @@
 <div align="center">
 
-# PORTSCAN // SIMPLES
-
 <img src="assets/banner.svg" alt="PORTSCAN" width="880">
+
+# PORTSCAN // SIMPLES
 
 **Educational TCP Port Scanner**
 
-![C](https://img.shields.io/badge/C-101010?style=flat-square&logo=c&logoColor=C40233)
-![Linux](https://img.shields.io/badge/Linux-101010?style=flat-square&logo=linux&logoColor=C40233)
-![TCP](https://img.shields.io/badge/protocol-TCP-C40233?style=flat-square)
+![C](https://img.shields.io/badge/C-101010?style=for-the-badge&logo=c&logoColor=EF365B)
+![Linux](https://img.shields.io/badge/Linux-101010?style=for-the-badge&logo=linux&logoColor=EF365B)
+![TCP](https://img.shields.io/badge/protocol-TCP-C40233?style=for-the-badge)
 
-[Português](#documentação-em-português) · [English](#english-guide)
+[![PORTUGUÊS](https://img.shields.io/badge/PORTUGU%C3%8AS-C40233?style=for-the-badge&labelColor=101014)](#documentação-em-português) [![ENGLISH](https://img.shields.io/badge/ENGLISH-C40233?style=for-the-badge&labelColor=101014)](#english-guide) [![PROFILE](https://img.shields.io/badge/PROFILE-C40233?style=for-the-badge&labelColor=101014)](https://github.com/corujareal)
 
 </div>
+
+> **NETWORK PROGRAMMING** — Educational IPv4 TCP socket programming / Aprendizado de sockets e conexões TCP em C.
 
 ---
 
 ## Documentação em português
+
+![Português — documentação](assets/section-pt.svg)
 
 ## 01 // Sobre o projeto
 
@@ -76,6 +80,8 @@ Projeto curricular para compreender a comunicação TCP e o comportamento de soc
 
 ## English guide
 
+![English — documentation](assets/section-en.svg)
+
 Portscan-Simples is a small educational TCP port scanner written in C. Its purpose is to demonstrate IPv4 sockets, TCP connections and fundamental network programming on Linux/POSIX systems.
 
 ### Build and run
@@ -110,5 +116,13 @@ The range is fixed, with no concurrency or explicit connection timeout. It does 
 **PORTSCAN // Learn the protocol, not just the tool.**
 
 [corujareal](https://github.com/corujareal)
+
+</div>
+
+<div align="center">
+
+[![Coruja — Observe. Understand. Adapt.](assets/footer.svg)](https://github.com/corujareal)
+
+[Back to top / Voltar ao início](#readme)
 
 </div>
