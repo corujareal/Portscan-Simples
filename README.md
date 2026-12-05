@@ -6,11 +6,11 @@
 
 **Educational TCP Port Scanner**
 
-![C](https://img.shields.io/badge/C-101010?style=for-the-badge&logo=c&logoColor=EF365B)
-![Linux](https://img.shields.io/badge/Linux-101010?style=for-the-badge&logo=linux&logoColor=EF365B)
-![TCP](https://img.shields.io/badge/protocol-TCP-C40233?style=for-the-badge)
+![C](assets/hud-tech-c.svg)
+![Linux](assets/hud-tech-linux.svg)
+![TCP](assets/hud-tech-tcp.svg)
 
-[![PORTUGUÊS](https://img.shields.io/badge/PORTUGU%C3%8AS-C40233?style=for-the-badge&labelColor=101014)](#documentação-em-português) [![ENGLISH](https://img.shields.io/badge/ENGLISH-C40233?style=for-the-badge&labelColor=101014)](#english-guide) [![PROFILE](https://img.shields.io/badge/PROFILE-C40233?style=for-the-badge&labelColor=101014)](https://github.com/corujareal)
+[![PORTUGUÊS](assets/hud-nav-pt.svg)](#documentação-em-português) [![ENGLISH](assets/hud-nav-en.svg)](#english-guide) [![PROFILE](assets/hud-nav-profile.svg)](https://github.com/corujareal)
 
 </div>
 
@@ -24,9 +24,13 @@
 
 ## 01 // Sobre o projeto
 
+![SOBRE O PROJETO](assets/hud-section-01.svg)
+
 Scanner TCP educacional escrito em C, com foco nos fundamentos de sockets, conexões TCP e programação de redes em Linux. O programa verifica sequencialmente as portas 1 a 1024 de um endereço IPv4 informado e imprime as conexões bem-sucedidas.
 
 ## 02 // Compilação e execução
+
+![COMPILAÇÃO E EXECUÇÃO](assets/hud-section-02.svg)
 
 Requisitos: Linux ou ambiente POSIX compatível, GCC e bibliotecas padrão do sistema.
 
@@ -40,6 +44,8 @@ gcc -Wall -Wextra portscan.c -o portscan
 O exemplo usa apenas a interface local. O resultado depende dos serviços em execução.
 
 ## 03 // Funcionamento
+
+![FUNCIONAMENTO](assets/hud-section-03.svg)
 
 ```text
 IPv4 informado
@@ -65,6 +71,8 @@ Fecha o socket e continua
 
 ## 04 // Limitações
 
+![LIMITAÇÕES](assets/hud-section-04.svg)
+
 - Faixa fixa de portas: 1–1024.
 - Execução sequencial, sem paralelismo ou timeout explícito.
 - Não implementa resolução de nomes de domínio ou IPv6.
@@ -73,6 +81,8 @@ Fecha o socket e continua
 - Não é uma alternativa completa a scanners de produção.
 
 ## 05 // Finalidade
+
+![FINALIDADE](assets/hud-section-05.svg)
 
 Projeto curricular para compreender a comunicação TCP e o comportamento de sockets. Execute somente em sistemas próprios ou com autorização expressa.
 
