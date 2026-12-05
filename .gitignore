@@ -1,0 +1,18 @@
+# Local C build artifacts
+/portscan
+/portscan.exe
+*.o
+*.obj
+*.out
+/build/
+/dist/
+
+# Local configuration and editor artifacts
+.env
+.env.*
+!.env.example
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
