@@ -1,0 +1,26 @@
+name: C build and input validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compile with warnings
+        run: cc -std=c11 -Wall -Wextra -Wpedantic -Werror portscan.c -o "$RUNNER_TEMP/portscan"
+      - name: Reject invalid input without network access
+        shell: bash
+        run: |
+          expect_rejection() {
+            local rc=0
+            "$RUNNER_TEMP/portscan" "$@" || rc=$?
+            test "$rc" -eq 1
+          }
+          expect_rejection
+          expect_rejection invalid
+          expect_rejection 127.1
+          expect_rejection 127.0.0.1 extra
