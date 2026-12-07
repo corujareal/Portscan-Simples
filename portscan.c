@@ -5,7 +5,7 @@
 #include <unistd.h> 
 
 int main(int argc, char *argv[]) {
-    if (argc < 2) {
+    if (argc != 2) {
         printf("Uso: %s <IP>\n", argv[0]);
         return 1;
     }
@@ -16,12 +16,11 @@ int main(int argc, char *argv[]) {
     int inicio = 1;
     int final = 1024;
     char *destino = argv[1];
-    struct sockaddr_in alvo;
+    struct sockaddr_in alvo = {0};
 
     // Converte o endereço IP uma única vez (fora do loop)
     alvo.sin_family = AF_INET;
-    alvo.sin_addr.s_addr = inet_addr(destino);
-    if (alvo.sin_addr.s_addr == INADDR_NONE) {
+    if (inet_pton(AF_INET, destino, &alvo.sin_addr) != 1) {
         printf("Erro: IP inválido: %s\n", destino);
         return 1;
     }
